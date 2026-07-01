@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6k0287/G/v1
+canonical_location: https://kanripo.org/bkk/KR6k0287/G/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 僧尼十種受法料簡圖
+  identifiers:
+    krp: KR6k0287
+    cbeta: G104n2272
+    cbeta_old_id: G104n2272
+    authorityid: CA0008637
+    json_key: G2272
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/G/G104/G104n2272.xml
+    old_id: G104n2272
+  edition:
+    short: G
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0287_000-G.yaml, hash: 'sha256:3f2a893ddb352f30d9c8575d90d255de97431fff4ad266b5f5e6d91091b43320'}
+  - {seq: 1, filename: KR6k0287_001-G.yaml, hash: 'sha256:08d33b5f08db37e939dad0ee98e3bfd88563fc11339e57e855ca44edf29a4dc7'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0287_000-G.markers.yaml, hash: 'sha256:3e1bff4d6fc64fbc715385b1820dc4b8a3222449ac1f97026906cb7705b8fcda'}
+  - {seq: 1, role: markers, filename: assets/KR6k0287_001-G.markers.yaml, hash: 'sha256:b2ba0b36e8bda4c9410e8732db378aebaf1e34fdf10b7008eb909be8a23a3c62'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0287_G_001-juan-start
+    span:
+    - body
+    - 0
+    - 1094
+  label: 僧尼十種受法料簡圖
+  type: juan
+  level: 1
+hash: sha256:f083051caddf42572e5d477b7eca540ee4c02985dcf3d4d2e412ed7e4997c648

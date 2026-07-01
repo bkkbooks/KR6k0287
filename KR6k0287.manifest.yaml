@@ -1,0 +1,36 @@
+canonical_identifier: bkk:krp/KR6k0287/v1
+canonical_location: https://kanripo.org/bkk/KR6k0287/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 僧尼十種受法料簡圖
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/G/G104/G104n2272.xml
+    old_id: G104n2272
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0287_000.yaml, hash: 'sha256:3f2a893ddb352f30d9c8575d90d255de97431fff4ad266b5f5e6d91091b43320'}
+  - {seq: 1, filename: KR6k0287_001.yaml, hash: 'sha256:b97d2b376d42d71147fe22201ef8fa781e69b778ca138fc9ef0142ce18f0903b'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6k0287_001.markers.yaml, hash: 'sha256:2fb447da14f87df8bbe1b832b8b39cae150d4c513034c12b428c0af44d41efa7'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0287_G_001-juan-start
+    span:
+    - body
+    - 0
+    - 1094
+  label: 僧尼十種受法料簡圖
+  type: juan
+  level: 1
+hash: sha256:d83baa4ec3c654c52cad9920f33ae04606f1fff3f67475e75dbfba82e22941da
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: G
