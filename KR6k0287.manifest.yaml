@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6k0287/v1
 canonical_location: https://kanripo.org/bkk/KR6k0287/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 僧尼十種受法料簡圖
   source:
@@ -14,10 +14,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6k0287_000.yaml, hash: 'sha256:3f2a893ddb352f30d9c8575d90d255de97431fff4ad266b5f5e6d91091b43320'}
-  - {seq: 1, filename: KR6k0287_001.yaml, hash: 'sha256:08d33b5f08db37e939dad0ee98e3bfd88563fc11339e57e855ca44edf29a4dc7'}
+  - {seq: 1, filename: KR6k0287_001.yaml, hash: 'sha256:ae4f7d1ad3a48d691b724bb5ed59c4d86c583c6b7f6d1b57f1cf9f1664366f4b'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6k0287_000.markers.yaml, hash: 'sha256:0ab4257bbbecdec46421928e0ff0d90b429b137f0d758b85e469107714d0be6e'}
-  - {seq: 1, role: markers, filename: assets/KR6k0287_001.markers.yaml, hash: 'sha256:8c61ab45d55096f8f2c2d1a9e005aa511c449640b640a99d748e2fd4860eefd6'}
+  - {seq: 1, role: markers, filename: assets/KR6k0287_001.markers.yaml, hash: 'sha256:ffcc92925a7e26dd25e4eb51df7d4c0be29e539e248c9ad75b3b7b9a1818b9b9'}
 table_of_contents:
 - ref:
     seq: 1
@@ -29,6 +29,9 @@ table_of_contents:
   label: 僧尼十種受法料簡圖
   type: juan
   level: 1
-hash: sha256:2b48b4c915b24283212245591c6dd59e1994cf9e212c1ea4e7ef328bd99ba4c2
+hash: sha256:bc8fb53adbf06ff4abb7dd8750ed31b970772b94887f13c7c3fddaeb2cfdf2c9
 editions:
 - short: G
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
